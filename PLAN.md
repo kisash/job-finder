@@ -11,8 +11,8 @@ These need nothing else first. If you are stuck on one, switch to another.
 
 | Task | Hours | What to do | How we check it |
 |---|---|---|---|
-| [ ] **T1** Check the data | 3 | Open the dataset in pandas, find the four fields, count salaries, read the license | Passes the rules in SPEC, section 5. Start with 5,000 rows, then confirm on the whole file |
-| [ ] **T2** Git and GitHub | 2 | Create a repository and `.gitignore` | The code is on GitHub; the dataset and `.venv` are not |
+| [x] **T1** Check the data | 3 | Open the dataset in pandas, find the four fields, count salaries, read the license | Passes the rules in SPEC, section 5. Start with 5,000 rows, then confirm on the whole file |
+| [x] **T2** Git and GitHub | 2 | Create a repository and `.gitignore` | The code is on GitHub; the dataset and `.venv` are not |
 | [ ] **T3** FastAPI basics | 2 | Write `/about` and `/double/{number}` from zero | `/double/5` returns 10. Kosty explains why `/double/abc` gives an error |
 | [ ] **T4** SQL basics | 3 | Learn SELECT, WHERE, INSERT on a small table | Writes 5 queries without help |
 | [ ] **T13** Text to numbers | 3 | Learn TF-IDF and cosine similarity on 5 short texts | Predicts which two texts are closest before running the code |
